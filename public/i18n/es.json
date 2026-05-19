@@ -1,0 +1,29 @@
+{
+  "toolbar": {
+    "home": "Inicio",
+    "examinerPerformanceOverview": "Resumen de Rendimiento de Evaluadores"
+  },
+  "home": {
+    "title": "Inicio",
+    "welcome": "Bienvenido a HIGN",
+    "analyticsTitle": "Analíticas del Examen de Estado Mental",
+    "analyticsSubtitle": "Analíticas de Calificación",
+    "examCount": "Cantidad de Evaluaciones",
+    "highestScore": "Calificación Más Alta",
+    "lowestScore": "Calificación Más Baja",
+    "averageScore": "Calificación Promedio"
+  },
+  "examinerPerformance": {
+    "title": "Resumen de Rendimiento de Evaluadores",
+    "cardTitle": "Evaluador",
+    "subtitle": "Rendimiento del Examen de Estado Mental",
+    "npi": "Identificador Nacional del Proveedor",
+    "assignedExamCount": "Cantidad Actual de Exámenes Asignados",
+    "averageAssignedTotalScore": "Promedio de Calificación Total de Exámenes Asignados"
+  },
+  "notFound": {
+    "title": "Página No Encontrada",
+    "message": "La ruta solicitada no fue encontrada:",
+    "button": "Volver al Inicio"
+  }
+}

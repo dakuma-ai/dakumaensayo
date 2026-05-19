@@ -1,0 +1,29 @@
+{
+  "toolbar": {
+    "home": "Home",
+    "examinerPerformanceOverview": "Examiner Performance Overview"
+  },
+  "home": {
+    "title": "Home",
+    "welcome": "Welcome to HIGN",
+    "analyticsTitle": "Mental State Exam Analytics",
+    "analyticsSubtitle": "Score Analytics",
+    "examCount": "Exam Count",
+    "highestScore": "Highest Score",
+    "lowestScore": "Lowest Score",
+    "averageScore": "Average Score"
+  },
+  "examinerPerformance": {
+    "title": "Examiner Performance Overview",
+    "cardTitle": "Examiner",
+    "subtitle": "Mental State Exam Performance",
+    "npi": "National Provider Identifier",
+    "assignedExamCount": "Current Assigned Mental State Exam Count",
+    "averageAssignedTotalScore": "Average Assigned Mental State Exam Total Score"
+  },
+  "notFound": {
+    "title": "Page Not Found",
+    "message": "The requested path was not found:",
+    "button": "Return to Home"
+  }
+}
